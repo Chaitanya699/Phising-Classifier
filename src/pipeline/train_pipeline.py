@@ -1,5 +1,6 @@
 import pathlib
-import sys, os
+import sys
+import os
 
 import numpy as np
 
@@ -8,6 +9,7 @@ from src.components.data_validation import DataValidation
 from src.components.data_transformation import DataTransformation
 from src.components.model_trainer import ModelTrainer
 from src.exception import CustomException
+import src.pipeline.predict_pipeline as predict_pipeline
 
 
 class TrainingPipeline:

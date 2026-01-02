@@ -43,8 +43,9 @@ class PredictionPipeline:
         """
 
         try:
-            pred_file_input_dir = "prediction_artifacts"
+            pred_file_input_dir = os.path.join(os.getcwd(), "prediction_artifacts")
             os.makedirs(pred_file_input_dir, exist_ok=True)
+
 
             input_csv_file = self.request.files['file']
             pred_file_path = os.path.join(pred_file_input_dir, input_csv_file.filename)
